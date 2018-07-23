@@ -34,5 +34,6 @@ BH1750_BRIGHTNESS_FACTOR | Faktor bei Verwendung des BH1750 lt. Datenblatt _defa
 WINDSPEED_MEASUREINTERVAL_SECONDS | Messintervall für Böen-Erkennung in Sekunden _default: 5_
 WINDDIR_TOLERANCE | kleinste Abweichung zwischen 2 Analogwerten, (geteilt durch 2) - 1  _default: 3_
 
-Array mit den analogen Messwerten für den Windrichtungs-Zirkel:<br>
+### Windrichtungsanzeiger
+Array mit den analogen Messwerten für den Windrichtungs-Zirkel, wie sie beim [Abgleich des Windrichtungsanzeigers](Abgleich_Windrichtungsanzeiger) ermittelt wurden:<br>
 `const uint16_t WINDDIRS[] = { 33 , 71, 51 , 111, 93, 317, 292 , 781, 544, 650, 180, 197, 183, 703, 40 , 41 };`
