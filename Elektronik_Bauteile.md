@@ -1,0 +1,14 @@
+benötigte Bauteile _(ohne Gewähr, dass es sich um die preiswertesten Angebote handelt!)_:
+- [Arduino Pro Mini 3.3V/8MHz](https://de.aliexpress.com/item/Free-Shipping-1pcs-pro-mini-atmega328-Pro-Mini-328-Mini-ATMEGA328-3-3V-8MHz-for-Arduino/32342672626.html)
+- [CC1101 (868MHz)](https://de.aliexpress.com/item/CC1101-Wireless-Module-Long-Distance-Transmission-Antenna-868MHZ-M115-For-FSK-GFSK-ASK-OOK-MSK-64/32635393463.html) Funkmodul
+- [VEML6070](https://www.ebay.de/itm/183207531222) UV-Sensor
+- [BME280](https://www.ebay.de/itm/253107395109) Temp-/Feuchte-/Luftdrucksensor
+- [MAX44009](https://www.ebay.de/itm/162727018038) _oder [BH1750](https://www.ebay.de/itm/162351871499) (jedoch nicht mehr empfohlen - der MAX44009 hat einen wesentlich größeren Messbereich)_ Helligkeitssensor
+- [AS3935](https://de.aliexpress.com/item/New-AS3935-lightning-sensor-Lightning-lightning-lightning-detection-storm-distance/32830108558.html) Blitzdetektor
+- [Regendetektorplatine von Eugen Stall](https://www.stall.biz/produkt/regenmelder-sensorplatine)
+  - 1x NPN-Transistor, der mind. 250mA Dauerlast verträgt, z.B. [MPSA13](https://www.ebay.de/itm/232313986603)
+  - 1x [Keramikkondensator 1nF](https://www.ebay.de/itm/263592684099)
+- 10x [Reed-Kontakte](https://www.ebay.de/itm/263000077321)
+- 2x [Keramikkondensator 100nF](https://www.ebay.de/itm/332507708454)
+- etliche Widerstände (Werte bitte dem [Schaltplan](Elektronik_Verdrahtung) entnehmen) 
+- 1x Mikro-Taster (zum Aktivieren der Anlernfunktion)
