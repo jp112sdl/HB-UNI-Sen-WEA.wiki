@@ -13,4 +13,5 @@ https://www.thingiverse.com/thing:2821592
 
 **Alternativ lassen sich auch andere Anemometer, die 1 Impuls je Umdrehung liefern, anschließen:**
   - z.B.: [Ersatz-Anemometer für die Funk-Wetterstation WS1080 und WS3080](https://www.elv.at/ersatz-anemometer-fuer-die-funk-wetterstation-ws1080-und-ws3080.html)
-**Als Windrichtungsmesser können auch andere Modell mit Widerstands-Zirkel eingesetzt werden**
+
+**Als Windrichtungsmesser können auch andere Modelle mit Widerstands-Zirkel eingesetzt werden**
