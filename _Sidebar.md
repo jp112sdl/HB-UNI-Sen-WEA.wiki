@@ -5,7 +5,7 @@
     - [Bauteile](Elektronik_Bauteile)
     - [Schaltplan / Verdrahtung](Elektronik_Verdrahtung)
   - [Mechanik](Mechanik)
-  - [Kalibrierung Windrichtungsanzeiger](Kalibrierung_Windrichtungsanzeiger)
+  - [Abgleich Windrichtungsanzeiger](Abgleich_Windrichtungsanzeiger)
 - Software
   - [Code](Code)
 - HomeMatic
