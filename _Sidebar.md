@@ -6,6 +6,7 @@
     - [Schaltplan / Verdrahtung](Elektronik_Verdrahtung)
   - [Mechanik](Mechanik)
   - [Abgleich Windrichtungsanzeiger](Abgleich_Windrichtungsanzeiger)
+  - [Abgleich Blitzdetektor](Abgleich_Blitzdetektor)
 - Software
   - [Code](Code)
 - HomeMatic
