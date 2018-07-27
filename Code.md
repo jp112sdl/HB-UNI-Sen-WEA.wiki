@@ -25,8 +25,8 @@ RAINDETECTOR_PIN | Eingangs-Pin, wenn anderer Regendetektor verwendet wird _defa
 RAINDETECTOR_PIN_LEVEL_ON_RAIN | Pin-Level bei Regenerkennung _default: LOW_
 RAINDETECTOR_CHECK_INTERVAL | Intervall der Regenerkennungsprüfung in Sekunden _default: 5_
 WINDDIRECTION_PIN| analoger Eingangs-Pin für die Windrichtungsmessung _default: A2_
-WINDCOUNTER_PIN | Windmesser Impulseingang-Pin _default: 5_
-RAINCOUNTER_PIN | Regenmengenmesser Impulseingang-Pin _default: 6_
+WINDSPEEDCOUNTER_PIN | Windmesser Impulseingang-Pin _default: 5_
+RAINQUANTITYCOUNTER_PIN | Regenmengenmesser Impulseingang-Pin _default: 6_
 CONFIG_BUTTON_PIN | Pin des Anlerntasters _default: 8_
 AS3935_IRQ_PIN | Eingans-Pin des IRQ-Pins vom Blitzdetektor _default: 3_
 AS3935_CS_PIN | Ausgangs-Pin ChipSelect des Blitzdetektors _default: 7_
