@@ -5,7 +5,18 @@ Um den Sketch flashen zu können werden zunächst folgende **Bibliotheken** in d
 - _[BH1750](https://github.com/claws/BH1750) Helligkeitsensor (nach Möglichkeit den MAX44009 Sensor einsetzen, dieser hat einen wesentlich größeren Messbereich und benötigt keine zusätzliche Lib)_
 
 **Hinweis:**<br>
-Der Haupt-Sketch [HB-UNI-Sen-WEA.ino](https://raw.githubusercontent.com/jp112sdl/HB-UNI-Sen-WEA/master/HB-UNI-Sen-WEA.ino) und die beiden Dateien für die AS3935-Unterstützung [PWFusion_AS3935.cpp](https://raw.githubusercontent.com/jp112sdl/HB-UNI-Sen-WEA/master/PWFusion_AS3935.cpp) [PWFusion_AS3935.h](https://raw.githubusercontent.com/jp112sdl/HB-UNI-Sen-WEA/master/PWFusion_AS3935.h) müssen gemeinsam in einem Verzeichnis liegen.
+Der Haupt-Sketch 
+ - [HB-UNI-Sen-WEA.ino](https://raw.githubusercontent.com/jp112sdl/HB-UNI-Sen-WEA/master/HB-UNI-Sen-WEA.ino) 
+
+und die beiden Dateien für die AS3935-Unterstützung:
+  - [PWFusion_AS3935.cpp](https://raw.githubusercontent.com/jp112sdl/HB-UNI-Sen-WEA/master/PWFusion_AS3935.cpp) 
+  - [PWFusion_AS3935.h](https://raw.githubusercontent.com/jp112sdl/HB-UNI-Sen-WEA/master/PWFusion_AS3935.h)
+
+müssen **gemeinsam in einem Verzeichnis** liegen.
+
+***
+
+Folgende individuelle Anpassungen können definiert werden:
 
 ### #define Anpassungen / Bedeutung
 | define | Bedeutung |
