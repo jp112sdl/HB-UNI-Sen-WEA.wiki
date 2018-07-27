@@ -1,4 +1,4 @@
-### Ermitteln der analogen Messwerte der verschiedene Positionen des Windrichtungsanzeigers
+# Ermitteln der analogen Messwerte der verschiedene Positionen des Windrichtungsanzeigers
 
 Damit der Windrichtungsanzeiger ordnungsgemäß arbeitet, muss er abgeglichen werden.<br>
 Dabei müssen für alle 16 Positionen _(8 Reedkontakte, die je nach Position des Magneten einzeln oder auch nebeneinanderliegend geschaltet werden)_ die Messwerte am analogen Eingang A2 ermittelt werden.<br>
