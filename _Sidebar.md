@@ -4,7 +4,8 @@
   - Elektronik
     - [Bauteile](Elektronik_Bauteile)
     - [Schaltplan / Verdrahtung](Elektronik_Verdrahtung)
-  - [Mechanik](Mechanik)
+  - Mechanik
+    - [3D Druck Bauteile](3D_Druck_Bauteile)
   - [Abgleich Windrichtungsanzeiger](Abgleich_Windrichtungsanzeiger)
   - [Abgleich Blitzdetektor](Abgleich_Blitzdetektor)
 - Software
