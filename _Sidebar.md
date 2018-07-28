@@ -6,7 +6,7 @@
     - [Schaltplan / Verdrahtung](Elektronik_Verdrahtung)
   - Mechanik
     - [3D Druck](3D_Druck_Bauteile)
-    - [Fertigteile Wind-/Regenmengenmesser](Fertigteile)
+    - [Fertigteile Wind/Regen](Fertigteile)
   - [Abgleich Windrichtungsanzeiger](Abgleich_Windrichtungsanzeiger)
   - [Abgleich Blitzdetektor](Abgleich_Blitzdetektor)
 - Software
