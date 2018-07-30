@@ -24,7 +24,7 @@ Folgende individuelle Anpassungen können definiert werden:
 NDEBUG | Deaktivieren jeglicher serieller Debug-Ausgaben
 NSENSORS | es werden nur Fake-Werte generiert (zum Testen mit der CCU ohne angeschlossene Sensoren)
 USE_MAX44009 | Helligkeitssensor MAX44009 wird verwendet
-USE_BH1750 | Helligkeitssensor MAX44009 wird verwendet
+USE_BH1750 | Helligkeitssensor BH1750 wird verwendet
 USE_RAINDETECTOR_STALLBIZ | als Regendetektor wird die Platine von stall.biz verwendet
 RAINDETECTOR_STALLBIZ_SENS_PIN | Mess-Pin _default: A3_
 RAINDETECTOR_STALLBIZ_CRG_PIN | Lade-Pin des Kondensators _default: 4_
