@@ -2,7 +2,6 @@ Um den Sketch flashen zu können werden zunächst folgende **Bibliotheken** in d
 - [AskSinPP](https://github.com/pa-pa/AskSinPP) (master)
   - [EnableInterrupt](https://github.com/GreyGnome/EnableInterrupt)
 - [BME280](https://github.com/finitespace/BME280) Temperatur / Feuchte / Luftdruck
-- _[BH1750](https://github.com/claws/BH1750) Helligkeitsensor (nach Möglichkeit den MAX44009 Sensor einsetzen, dieser hat einen wesentlich größeren Messbereich und benötigt keine zusätzliche Lib)_
 
 **Hinweis:**<br>
 Der Haupt-Sketch 
@@ -23,8 +22,6 @@ Folgende individuelle Anpassungen können definiert werden:
 |----------|:-------------|
 NDEBUG | Deaktivieren jeglicher serieller Debug-Ausgaben
 NSENSORS | es werden nur Fake-Werte generiert (zum Testen mit der CCU ohne angeschlossene Sensoren)
-USE_MAX44009 | Helligkeitssensor MAX44009 wird verwendet
-USE_BH1750 | Helligkeitssensor BH1750 wird verwendet
 USE_RAINDETECTOR_STALLBIZ | als Regendetektor wird die Platine von stall.biz verwendet
 RAINDETECTOR_STALLBIZ_SENS_PIN | Mess-Pin _default: A3_
 RAINDETECTOR_STALLBIZ_CRG_PIN | Lade-Pin des Kondensators _default: 4_
@@ -42,7 +39,6 @@ RAINQUANTITYCOUNTER_PIN | Regenmengenmesser Impulseingang-Pin _default: 6_
 CONFIG_BUTTON_PIN | Pin des Anlerntasters _default: 8_
 AS3935_IRQ_PIN | Eingans-Pin des IRQ-Pins vom Blitzdetektor _default: 3_
 AS3935_CS_PIN | Ausgangs-Pin ChipSelect des Blitzdetektors _default: 7_
-BH1750_BRIGHTNESS_FACTOR | Faktor bei Verwendung des BH1750 lt. Datenblatt _default: 1.2_ 
 WINDSPEED_MEASUREINTERVAL_SECONDS | Messintervall für Böen-Erkennung in Sekunden _default: 5_
 WINDDIR_TOLERANCE | kleinste Abweichung zwischen 2 Analogwerten, (geteilt durch 2) - 1  _default: 3_
 
