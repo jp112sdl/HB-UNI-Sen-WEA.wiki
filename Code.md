@@ -21,7 +21,6 @@ Folgende individuelle Anpassungen können definiert werden:
 ### #define Anpassungen / Bedeutung
 | define | Bedeutung |
 |----------|:-------------|
-USE_OTA_BOOTLOADER | bei Verwendung des [OTA-Bootloaders](https://github.com/pa-pa/AskSinPP/tree/master/bootloader/avr)
 NDEBUG | Deaktivieren jeglicher serieller Debug-Ausgaben
 NSENSORS | es werden nur Fake-Werte generiert (zum Testen mit der CCU ohne angeschlossene Sensoren)
 USE_MAX44009 | Helligkeitssensor MAX44009 wird verwendet
