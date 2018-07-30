@@ -3,7 +3,7 @@ benötigte Bauteile _(ohne Gewähr, dass es sich um die preiswertesten Angebote 
 - [CC1101 (868MHz)](https://de.aliexpress.com/item/CC1101-Wireless-Module-Long-Distance-Transmission-Antenna-868MHZ-M115-For-FSK-GFSK-ASK-OOK-MSK-64/32635393463.html) Funkmodul
 - [VEML6070](https://www.ebay.de/itm/183207531222) UV-Sensor
 - [BME280](https://www.ebay.de/itm/253107395109) Temp-/Feuchte-/Luftdrucksensor
-- [MAX44009](https://www.ebay.de/itm/162727018038) _oder [BH1750](https://www.ebay.de/itm/162351871499) (jedoch nicht mehr empfohlen - der MAX44009 hat einen wesentlich größeren Messbereich)_ Helligkeitssensor
+- [MAX44009](https://www.ebay.de/itm/162727018038) Helligkeitssensor
 - [AS3935](https://de.aliexpress.com/item/New-AS3935-lightning-sensor-Lightning-lightning-lightning-detection-storm-distance/32830108558.html) Blitzdetektor
 - [Regendetektorplatine von Eugen Stall](https://www.stall.biz/produkt/regenmelder-sensorplatine)
   - 1x NPN-Transistor, der mind. 250mA Dauerlast verträgt, z.B. [MPSA13](https://www.ebay.de/itm/232313986603)
