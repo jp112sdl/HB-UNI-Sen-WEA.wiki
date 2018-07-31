@@ -15,5 +15,6 @@
   - [Addon](Addon)
   - [Geräteeinstellungen](CCU_Geräteeinstellungen)
   - Direktverknüpfungen
+    - [Experteneinstellungen aktivieren](CCU_Experteneinstellungen)
     - [Regendetektor](CCU_DV_Regen)
     - [Böen/Sturm](CCU_DV_Sturm)
