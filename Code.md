@@ -40,7 +40,6 @@ CONFIG_BUTTON_PIN | Pin des Anlerntasters _default: 8_
 AS3935_IRQ_PIN | Eingans-Pin des IRQ-Pins vom Blitzdetektor _default: 3_
 AS3935_CS_PIN | Ausgangs-Pin ChipSelect des Blitzdetektors _default: 7_
 WINDSPEED_MEASUREINTERVAL_SECONDS | Messintervall für Böen-Erkennung in Sekunden _default: 5_
-WINDDIR_TOLERANCE | kleinste Abweichung zwischen 2 Analogwerten, (geteilt durch 2) - 1  _default: 3_
 
 ### Windrichtungsanzeiger
 Array mit den analogen Messwerten für den Windrichtungs-Zirkel, wie sie beim [Abgleich des Windrichtungsanzeigers](Abgleich_Windrichtungsanzeiger) ermittelt wurden:<br>
