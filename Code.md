@@ -6,6 +6,10 @@ und die beiden Dateien für die AS3935-Unterstützung:
   - [PWFusion_AS3935.cpp](https://raw.githubusercontent.com/jp112sdl/HB-UNI-Sen-WEA/master/PWFusion_AS3935.cpp) 
   - [PWFusion_AS3935.h](https://raw.githubusercontent.com/jp112sdl/HB-UNI-Sen-WEA/master/PWFusion_AS3935.h)
 
+sowie der **Ordner** [Sensors](https://github.com/jp112sdl/HB-UNI-Sen-WEA/tree/master/Sensors) (mit den beiden Dateien)
+  - [Sens_As3935.h](https://github.com/jp112sdl/HB-UNI-Sen-WEA/blob/master/Sensors/Sens_As3935.h)
+  - [Sens_Bme280.h](https://github.com/jp112sdl/HB-UNI-Sen-WEA/blob/master/Sensors/Sens_Bme280.h)
+
 müssen **gemeinsam in einem Verzeichnis** liegen.
 
 ***
