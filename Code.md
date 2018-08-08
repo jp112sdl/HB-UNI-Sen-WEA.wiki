@@ -1,8 +1,3 @@
-Um den Sketch flashen zu können werden zunächst folgende **Bibliotheken** in der Arduino IDE benötigt:
-- [AskSinPP](https://github.com/pa-pa/AskSinPP) (master)
-  - [EnableInterrupt](https://github.com/GreyGnome/EnableInterrupt)
-- [BME280](https://github.com/finitespace/BME280) Temperatur / Feuchte / Luftdruck
-
 **Hinweis:**<br>
 Der Haupt-Sketch 
  - [HB-UNI-Sen-WEA.ino](https://raw.githubusercontent.com/jp112sdl/HB-UNI-Sen-WEA/master/HB-UNI-Sen-WEA.ino) 
