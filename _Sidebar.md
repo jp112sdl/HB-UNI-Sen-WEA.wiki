@@ -10,6 +10,7 @@
   - [Abgleich Windrichtungsanzeiger](Abgleich_Windrichtungsanzeiger)
   - [Abgleich Blitzdetektor](Abgleich_Blitzdetektor)
 - Software
+  - [Arduino IDE](Arduino_IDE)
   - [Code](Code)
 - HomeMatic
   - [Addon](Addon)
