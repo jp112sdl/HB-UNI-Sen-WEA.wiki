@@ -4,6 +4,7 @@
   - Elektronik
     - [Bauteile](Elektronik_Bauteile)
     - [Schaltplan / Verdrahtung](Elektronik_Verdrahtung)
+    - [Platine](Platine)
   - Mechanik
     - [3D Druck](3D_Druck_Bauteile)
     - [Fertigteile Wind/Regen](Fertigteile)
