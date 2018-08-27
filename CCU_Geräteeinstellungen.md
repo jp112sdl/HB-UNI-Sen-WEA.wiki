@@ -1,4 +1,4 @@
-![einstellungen](https://github.com/jp112sdl/HB-UNI-Sen-WEA/blob/dev_raindetector_and_peering/Images/CCU_Einstellungen.png)
+![einstellungen](https://github.com/jp112sdl/HB-UNI-Sen-WEA/blob/master/Images/CCU_Einstellungen.png)
 
 | Einstellung | Bedeutung |
 |----------|:-------------|
