@@ -14,11 +14,11 @@ Blitzdetektor Watchdog Threshold| (2) oder siehe [AS3935 Doku](https://github.co
 Blitzdetektor NoiseFloorLevel| (2) oder siehe [AS3935 Doku](https://github.com/jp112sdl/HB-UNI-Sen-WEA/raw/master/docs/AS3935.pdf) Seite 30
 Blitzdetektor SpikeRejection| (2) oder siehe [AS3935 Doku](https://github.com/jp112sdl/HB-UNI-Sen-WEA/raw/master/docs/AS3935.pdf) Seiten 29-32
 zusätzliche Benachrichtigung bei Böen über | wird die eingestelle Böengeschwindigkeit überschritten, werden unmittelbar die Daten gesendet
-Regendetektor Typ | `keiner oder generisch` -> es wird ein H/L Pegel an Pin 9 erwertet; `Stall.biz` -> Auswertung der Werte lt. folgender Liste:
-Regenerkennung Einschaltschwelle | Analogwert bei dessen Überschreitung "Regen erkannt" wird
-Regenerkennung Ausschaltschwelle | Analogwert bei dessen Unterschreitung "Regen nicht erkannt" wird
-Heizung Einschaltschwelle | Analogwert bei dessen Überschreitung die Heizung eingeschaltet wird
-Heizung Ausschaltschwelle | Analogwert bei dessen Überschreitung die Heizung wieder ausgeschaltet wird
+Regendetektor Typ | - `keiner oder generisch` -> es wird ein H/L Pegel an Pin 9 erwertet<br/> - `Stall.biz` -> Auswertung der Werte lt. folgender Liste:
+Stall.biz Regendetektor Regenerkennung Einschaltschwelle | Analogwert bei dessen Überschreitung "Regen erkannt" wird
+Stall.biz Regendetektor Regenerkennung Ausschaltschwelle | Analogwert bei dessen Unterschreitung "Regen nicht erkannt" wird
+Stall.biz Regendetektor Heizung Einschaltschwelle | Analogwert bei dessen Überschreitung die Heizung eingeschaltet wird
+Stall.biz Regendetektor Heizung Ausschaltschwelle | Analogwert bei dessen Überschreitung die Heizung wieder ausgeschaltet wird
 
 
 **Hinweis:**<br>
