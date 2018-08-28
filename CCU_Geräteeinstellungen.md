@@ -13,3 +13,5 @@ zusätzliche Benachrichtigung bei Böen über | wird die eingestelle Böengeschw
 
 **Hinweis:**<br>
 Bei Regenerkennung wird generell sofort ein Telegramm gesendet!
+
+Bereits ermittelte Kalibrierungsdaten sind [hier](https://github.com/jp112sdl/HB-UNI-Sen-WEA/wiki/Kalibrierungsdaten_Sensoren) zu finden.
