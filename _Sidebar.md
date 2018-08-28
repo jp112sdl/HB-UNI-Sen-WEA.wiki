@@ -16,6 +16,7 @@
 - HomeMatic
   - [Addon](Addon)
   - [Geräteeinstellungen](CCU_Geräteeinstellungen)
+    - [Kalibrierungsdaten](Kalibrierungsdaten_Sensoren)
   - Direktverknüpfungen
     - [Experteneinstellungen aktivieren](CCU_Experteneinstellungen)
     - [Regendetektor](CCU_DV_Regen)
