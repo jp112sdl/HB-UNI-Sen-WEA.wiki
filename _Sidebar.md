@@ -15,7 +15,7 @@
   - [Code](Code)
 - HomeMatic
   - [Addon](Addon)
-    - [Regenmengenmesser] anpassen
+    - [Regenmengenmesser](RAIN_COUNTER) anpassen
   - [Geräteeinstellungen](CCU_Geräteeinstellungen)
     - [Kalibrierungsdaten](Kalibrierungsdaten_Sensoren)
   - Direktverknüpfungen
