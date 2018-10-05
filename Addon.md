@@ -2,7 +2,7 @@
 
 Informationen zur Installation und zum Addon findet ihr auf dessen Seite: https://github.com/jp112sdl/JP-HB-Devices-addon
 
-Um die Wetterstation in das HomeMatic-System einbinden zu können, wird [Addon Version V1.9a](https://github.com/jp112sdl/JP-HB-Devices-addon/releases/latest) oder höher, benötigt.
+Um die Wetterstation in das HomeMatic-System einbinden zu können, wird [Addon Version V1.20](https://github.com/jp112sdl/JP-HB-Devices-addon/releases/latest) oder höher, benötigt.
 
 ![addon](https://github.com/jp112sdl/HB-UNI-Sen-WEA/blob/master/Images/CCU_Addon.png)
 
