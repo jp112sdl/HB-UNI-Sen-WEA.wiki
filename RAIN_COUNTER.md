@@ -21,7 +21,7 @@ nach <br/>
 `/usr/local/addons/jp-hb-devices-addon/customized_firmware`<br>
 kopieren.
 
-2. Editieren der Datei `/usr/local/addons/jp-hb-devices-addon/customized_firmware/hb-uni-sen-wea_ge_v14.xml`
+2. Editieren der Datei `/usr/local/addons/jp-hb-devices-addon/customized_firmware/hb-uni-sen-wea_ge_v14.xml`<br>
 Folgende Sektion suchen:
   ```
         <parameter id="RAIN_COUNTER" operations="read,event" control="NONE">
