@@ -5,6 +5,9 @@ https://www.thingiverse.com/thing:2849562
 - Halterung für die Platine + Sensoren:<br>
 https://www.thingiverse.com/thing:2821592
 
+- Modifikationen von Christoph (siehe [Foto auf der Startseite](https://raw.githubusercontent.com/jp112sdl/HB-UNI-Sen-WEA/master/Images/sample1_1.jpg)):<br>
+https://www.thingiverse.com/thing:3173141
+
 **und diesen zusätzlichen Bauteilen:**
 - Neodym-Magnete: [eBay-Link](https://www.ebay.de/itm/180935986047) <br>
 - Kugellager: [eBay-Link](https://www.ebay.de/itm/251368539841)
