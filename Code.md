@@ -21,15 +21,11 @@ Folgende individuelle Anpassungen können definiert werden:
 |----------|:-------------|
 NDEBUG | Deaktivieren jeglicher serieller Debug-Ausgaben
 NSENSORS | es werden nur Fake-Werte generiert (zum Testen mit der CCU ohne angeschlossene Sensoren)
-USE_RAINDETECTOR_STALLBIZ | als Regendetektor wird die Platine von stall.biz verwendet
 RAINDETECTOR_STALLBIZ_SENS_PIN | Mess-Pin _default: A3_
 RAINDETECTOR_STALLBIZ_CRG_PIN | Lade-Pin des Kondensators _default: 4_
 RAINDETECTOR_STALLBIZ_HEAT_PIN | Heizung _default: 9_
-RAINDETECTOR_STALLBIZ_RAIN_HI_THRESHOLD | analoger Messwert, Grenzwert für Regen ab überschreiten von _default: 750_
-RAINDETECTOR_STALLBIZ_RAIN_LO_THRESHOLD | analoger Messwert, Grenzwert für Regen bis unterschreiten von _default: 500_
-RAINDETECTOR_STALLBIZ_HEAT_HI_THRESHOLD | analoger Messwert, Grenzwert für Heizungsabschaltung ab überschreiten von _default: 500_
-RAINDETECTOR_STALLBIZ_HEAT_LO_THRESHOLD | analoger Messwert, Grenzwert für Heizungsabschaltung bis unterschreiten von _default: 400_
-RAINDETECTOR_PIN | Eingangs-Pin, wenn anderer Regendetektor verwendet wird _default: 9_
+RAINDETECTOR_STALLBIZ_HEAT_DEWFALL_T | Temperaturschwelle bei aktiviertem "automatisch Heizen bei Erreichen des Taupunkts"; _default = 20 (heizen bei +/- 2,0°C um den Taupunkt)_
+RAINDETECTOR_PIN | Eingangs-Pin, bei Verwendung eines Regensensors mit H/L-Pegel Ausgang _default: 9_
 RAINDETECTOR_PIN_LEVEL_ON_RAIN | Pin-Level bei Regenerkennung _default: LOW_
 RAINDETECTOR_CHECK_INTERVAL | Intervall der Regenerkennungsprüfung in Sekunden _default: 5_
 WINDDIRECTION_PIN| analoger Eingangs-Pin für die Windrichtungsmessung _default: A2_
