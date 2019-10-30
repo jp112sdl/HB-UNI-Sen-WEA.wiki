@@ -1,5 +1,5 @@
 **➡️ 3D Drucker Besitzer bedienen sich am besten an Jans [Thingiverse-Vorlage](https://www.thingiverse.com/thing:3945121
-).**<br>
+).**<br>_Alternativ auch in seinem Github-Repo zum [Download](https://github.com/Schmelzerboy/HB-UNI-Sen-WEA-Hardware-Instructions)._<br>
 Vielen Dank! Er hat da echt viel Arbeit in das komplette Redesign gesteckt!
 <img src="https://cdn.thingiverse.com/renders/bc/3e/05/08/8d/39cd5e9ab311b5be2efcffd579d848f7_preview_featured.jpg">
 
